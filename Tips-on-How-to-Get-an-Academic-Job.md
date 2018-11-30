@@ -1,0 +1,1 @@
+*[Dr. Philip Guo: Reflections on my tenure-track assistant professor job search](http://www.pgbovine.net/guo-faculty-job-search.pdf)
