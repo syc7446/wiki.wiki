@@ -1,1 +1,1 @@
-* [Dr. Liang Huang](http://web.engr.oregonstate.edu/~huanlian/teaching/writing/cuny-gc/how-to-paper-talk-CUNY.pdf)
+* [Dr. Liang Huang: How to Write a Good Paper and How to Give a Good Talk](http://web.engr.oregonstate.edu/~huanlian/teaching/writing/cuny-gc/how-to-paper-talk-CUNY.pdf)
