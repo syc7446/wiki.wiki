@@ -6,3 +6,5 @@
   * [Dr. Kevin Jamieson: Online and Adaptive Methods for Machine Learning](https://courses.cs.washington.edu/courses/cse599i/18wi/)
   * [Dr. Csaba Szepesvári: Bandit Algorithms](http://banditalgs.com/)
 
+* Machine Learning-related Topics
+  * [Auton Lab from CMU](https://www.autonlab.org/tutorials)
