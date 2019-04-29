@@ -1,2 +1,4 @@
 * [Dr. Seth Hutchinson: Surviving the review process](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5663683)
-[Dr. Alex Owen-Hill: This Single Statement Generates Great Robotic Research](https://blog.robotiq.com/this-single-statement-generates-great-robotics-research)
+
+
+* [Dr. Philip Guo: Reflections on my tenure-track assistant professor job search](http://www.pgbovine.net/guo-faculty-job-search.pdf)
