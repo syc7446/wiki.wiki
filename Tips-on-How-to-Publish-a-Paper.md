@@ -1,1 +1,1 @@
-* [Dr. Seth Hutchinson: Surviving the review process](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5663683)
+* [**Surviving the Review Process** by Seth Hutchinson](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5663683)
