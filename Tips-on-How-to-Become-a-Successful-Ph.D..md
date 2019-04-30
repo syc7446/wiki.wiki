@@ -1,4 +1,4 @@
-* [A Thesis Proposal is a Contract by Matt Might](http://matt.might.net/articles/advice-for-phd-thesis-proposals/)
+* [*A Thesis Proposal is a Contract* by Matt Might](http://matt.might.net/articles/advice-for-phd-thesis-proposals/)
 
 * [Academic Martial Arts: Defending your Ph.D. by Matt Might](http://matt.might.net/articles/phd-defense-tips/)
 
