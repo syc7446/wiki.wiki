@@ -5,4 +5,4 @@
 * [Dr. Alex Owen-Hill: 
 How to Design a Robotics Experiment in 5 Steps](https://blog.robotiq.com/how-to-design-a-robotics-experiment-in-5-steps)
 
-* [Dr. Keenan Crane: Inforgraphic about the emotional ups and downs of doing research.](http://www.cs.cmu.edu/~kmcrane/ResearchRollercoaster.pdf)
+* [Dr. Keenan Crane: Inforgraphic about the Emotional Ups and Downs of Doing Research.](http://www.cs.cmu.edu/~kmcrane/ResearchRollercoaster.pdf)
