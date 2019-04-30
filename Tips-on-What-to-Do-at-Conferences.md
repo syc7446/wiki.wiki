@@ -1,4 +1,4 @@
-Dr. Chinmay Kulkarni said:
+According to Chinmay Kulkarni:
 
 Here’s what I wish someone had told me. 
 1. Attend the talks. They are often the result of years of work, and show you the top work. They also help you build research taste.
