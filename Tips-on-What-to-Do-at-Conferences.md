@@ -1,7 +1,6 @@
-* [**Nine things I wish I had known the first time I came to NIPS** by Jennifer Wortman Vaughan](https://medium.com/@jennwv/nine-things-i-wish-i-had-known-the-first-time-i-came-to-nips-b939330661ed)
+### [**Nine things I wish I had known the first time I came to NIPS** by Jennifer Wortman Vaughan](https://medium.com/@jennwv/nine-things-i-wish-i-had-known-the-first-time-i-came-to-nips-b939330661ed)
 
-* According to Chinmay Kulkarni:
-
+### According to Chinmay Kulkarni:
 Here’s what I wish someone had told me. 
 1. Attend the talks. They are often the result of years of work, and show you the top work. They also help you build research taste.
 
