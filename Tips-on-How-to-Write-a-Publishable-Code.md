@@ -1,1 +1,1 @@
-* [**Try to Start It! The Challenge of Reusing Code in Robotics Research** by Enric Cervera](https://ieeexplore.ieee.org/abstract/document/8514000)
+### [**Try to Start It! The Challenge of Reusing Code in Robotics Research** by Enric Cervera](https://ieeexplore.ieee.org/abstract/document/8514000)
