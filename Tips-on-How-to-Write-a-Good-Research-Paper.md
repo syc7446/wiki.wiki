@@ -8,9 +8,9 @@
 
 * Academic Writing Tips
 
- * Do not use contractions: e.g., are don't, can't, shouldn't. Use do not, cannot, should not instead.
+  * Do not use contractions: e.g., are don't, can't, shouldn't. Use do not, cannot, should not instead.
 
- * Avoid there is/there are: e.g., There are many issues that students face at university. &rarr; Students face many issues at university.
+  * Avoid there is/there are: e.g., There are many issues that students face at university. &rarr; Students face many issues at university.
 
  * Do not use common words: e.g., really, very, a lot, so.
 
