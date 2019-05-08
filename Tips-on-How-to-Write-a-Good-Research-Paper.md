@@ -6,3 +6,6 @@
 
 * [**How to Write a Paper** by Nikolaus Correll](http://correll.cs.colorado.edu/?p=2218)
 
+* Academic Writing Tips
+** Do not use contractions: e.g., are don't, can't, shouldn't. Use do not, cannot, should not instead.
+** Avoid there is/there are: e.g., There are many issues that students face at university &rarr; Students face many issues at university
