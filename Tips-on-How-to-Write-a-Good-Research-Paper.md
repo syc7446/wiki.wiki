@@ -12,8 +12,8 @@
 
   * Avoid there is/there are: e.g., There are many issues that students face at university. &rarr; Students face many issues at university.
 
- * Do not use common words: e.g., really, very, a lot, so.
+  * Do not use common words: e.g., really, very, a lot, so.
 
- * Use active voice instead of passive voice.
+  * Use active voice instead of passive voice.
 
- * Use strong verbs﻿: e.g., He gave assistance to my friend. &rarr;  He assisted my friend. Check the noun to see if it is in fact a verb. Then, contract verb+noun to a verb.
+  * Use strong verbs﻿: e.g., He gave assistance to my friend. &rarr;  He assisted my friend. Check the noun to see if it is in fact a verb. Then, contract verb+noun to a verb.
