@@ -1,5 +1,14 @@
 ### [**Nine things I wish I had known the first time I came to NIPS** by Jennifer Wortman Vaughan](https://medium.com/@jennwv/nine-things-i-wish-i-had-known-the-first-time-i-came-to-nips-b939330661ed)
 
+### Tips on Making a Schedule before Attending a Conference
+1. Book a hotel as close as (ideally, right next) to the conference location. You do not want to spend lots of energy going to and returning from the conference location. Furthermore, you might want a quiet place to take a short rest in the middle of a day.
+
+2. Do not plan anything one day before the 1st day of the conference even though you get there early. This is a must-do action!
+
+3. Bringing a cough drop (e.g., Halls) might be a good idea in order to protect you from sore throat. You are going to talk a lot!
+
+4. Prepare a small notebook and a pen (that you can easily hold) to quickly write down things you learn from the session and one's information (name and email address). I tried MacBook and iPad but none of them worked for me effectively.
+
 ### According to Chinmay Kulkarni:
 Here’s what I wish someone had told me. 
 1. Attend the talks. They are often the result of years of work, and show you the top work. They also help you build research taste.
