@@ -1,6 +1,6 @@
 ### [**Nine things I wish I had known the first time I came to NIPS** by Jennifer Wortman Vaughan](https://medium.com/@jennwv/nine-things-i-wish-i-had-known-the-first-time-i-came-to-nips-b939330661ed)
 
-### Useful Tips to know before Attending a Conference
+### Useful Tips to Know before Attending a Conference
 1. Book a hotel as close as (ideally, right next) to the conference location. You do not want to spend lots of energy going to and returning from the conference location. Furthermore, you might want a quiet place to take a short rest in the middle of a day.
 
 2. Do not plan anything one day before the 1st day of the conference even though you get there early. This is a must-do action!
