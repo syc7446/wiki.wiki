@@ -1,0 +1,2 @@
+### Tips on Preparing for an Interview
+* Find host's talks on Youtube and listen to them. This is a faster way of figuring out his/her recent research than reading the papers. You will get familiar with the language they use, the person and even his/her English.
