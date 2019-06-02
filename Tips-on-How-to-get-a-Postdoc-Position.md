@@ -1,5 +1,5 @@
 ### Tips on Preparing for an Interview
-* While preparing for your research slides, use the language they use. Think of how your research can be related to their research (do not just talk about your own language they might not be interested in).
+* When preparing for your research slides, use the language they use. Think of how your research can be related to their research (do not just talk about your own language they might not be interested in).
 
 * Listen to host's talks on Youtube. This is a faster way of figuring out his/her recent research interest and direction than reading the papers. You will get familiar with the language he/she uses, and even the person.
 
