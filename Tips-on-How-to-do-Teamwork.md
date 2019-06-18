@@ -1,0 +1,1 @@
+### [**Using Trello in Academia** by Christian Bettstetter](https://medium.com/@bettstetter/using-trello-in-academia-fd0462b6b5a6)
