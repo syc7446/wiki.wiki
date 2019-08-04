@@ -7,4 +7,5 @@
 * [Csaba Szepesvári: Bandit Algorithms](http://banditalgs.com/)
 
 ### Machine Learning-related Topics
-* [Auton Lab from CMU](https://www.autonlab.org/tutorials)
+* [Tutorials by Andrew W. Moore](http://www.cs.cmu.edu/~awm/tutorials.html)
+* [Blog by Marco Tulio Ribeiro](https://homes.cs.washington.edu/~marcotcr/blog/)
