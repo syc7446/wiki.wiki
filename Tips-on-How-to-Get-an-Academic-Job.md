@@ -1,5 +1,7 @@
 ### [**Reflections on my Tenure-Track Assistant Professor Job Search** by Philip Guo](http://www.pgbovine.net/guo-faculty-job-search.pdf)
 
+### [**What I Wish I Had Known Early in Graduate School but Didn’t (and how to prepare for a good job afterward)** by Sven Koenig](http://idm-lab.org/advice.html)
+
 ### Tips on Cover Letter
 
 * **Tell a story**. This is the place where you want to stand out. Take a broad view but need to emphasize your specialty.
