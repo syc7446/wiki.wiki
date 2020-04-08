@@ -19,7 +19,7 @@ In terminal:
 1. `ssh -C -D 10000 <username>@satori-login-001.mit.edu`
 2. `conda activate <environment name>`
 3. `conda install jupyterlab`
-4. `python -m ipykernel install --user --name meta-learning`
+4. `python -m ipykernel install --user --name <environment name>`
 5. Interactive jobs: `bsub -W 3:00 -q normal -gpu "num=2" -R "select[type==any]" -Is bash`
 6. `conda activate <environment name>`
 7. `jupyter lab --ip 0.0.0.0 --no-browser`
