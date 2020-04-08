@@ -23,4 +23,4 @@ In terminal:
 5. Interactive jobs: `bsub -W 3:00 -q normal -gpu "num=2" -R "select[type==any]" -Is bash`
 6. `conda activate <environment name>`
 7. `jupyter lab --ip 0.0.0.0 --no-browser`
-8. Copy and paste the URL to Firefox and replace `nodexxxx` with `172.30.100.11`
+8. Copy and paste the URL to Firefox and replace `node00xx` with `172.30.100.xx` Make sure both "xx"s are the same.
