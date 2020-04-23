@@ -8,6 +8,7 @@
 # Mask R-CNN
 ## Setup
 Ubuntu 18.04, ROS Melodic, Python 3.6
+- Install python3 libraries using `pip3 install -r requirements.txt`
 
 ## Troubleshooting
 ### Virtualenv-related issues
