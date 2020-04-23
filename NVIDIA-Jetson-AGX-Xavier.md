@@ -12,7 +12,7 @@ Ubuntu 18.04, ROS Melodic, Python 3.6
 
 ## Troubleshooting
 ### Virtualenv-related issues
-- When creating a new virtualenv and facing `ModuleNotFoundError: No module named 'cv2'` error, it is a symlink issue: https://stackoverflow.com/a/21212023
+- When creating a new virtualenv and facing `ModuleNotFoundError: No module named 'cv2'` error, it is a symlink issue (no need to install vision_opencv): https://stackoverflow.com/a/21212023
 
 ### Other issues
 - `AttributeError: module 'keras.engine.topology' has no attribute 'load_weights_from_hdf5_group_by_name'`: https://github.com/matterport/Mask_RCNN/issues/566#issuecomment-396624673
