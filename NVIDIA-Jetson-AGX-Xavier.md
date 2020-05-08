@@ -5,6 +5,10 @@
 - ROS installation: https://github.com/jetsonhacks/installROSXavier
 - OpenCV 3.4: https://www.jetsonhacks.com/2018/11/08/build-opencv-3-4-on-nvidia-jetson-agx-xavier-developer-kit/
 
+# Xavier Power Mode
+
+- To set to the maximum power mode, do `sudo nvpmodel -m 0`: https://www.jetsonhacks.com/2018/10/07/nvpmodel-nvidia-jetson-agx-xavier-developer-kit/
+
 # Mask R-CNN
 ## Setup
 Ubuntu 18.04, ROS Melodic, Python 3.6
