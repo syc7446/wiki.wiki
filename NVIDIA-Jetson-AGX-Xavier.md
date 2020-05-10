@@ -18,6 +18,8 @@ Ubuntu 18.04, ROS Melodic, Python 3.6
 - Github website: https://github.com/akio/mask_rcnn_ros
 
 ## How to Use
+Ethernet and WiFi setting for master and Jetson AGX Xavier: https://risc.readthedocs.io/2-ros-network-wifi-ethernet.html
+
 On the master machine:
 1. `export ROS_MASTER_URI=http://[master_ip_address]:11311`
 2. `export ROS_PI=[master_ip_address]`
