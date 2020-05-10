@@ -37,6 +37,9 @@ On Jetson AGX Xavier:
 6. Run `mask_rcnn_ros` by: `roslaunch mask_rcnn_ros mask_rcnn.launch`
 
 ## Troubleshooting
+### Mask R-CNN-related issues
+- If you face the error message of `ValueError: Dimension 1 in both shapes must be equal, but are 12 and 324. Shapes are [1024,12] and [1024,324]. for 'Assign_682' (op: 'Assign') with input shapes: [1024,12], [1024,324].`, then refer to: https://github.com/matterport/Mask_RCNN/issues/363#issuecomment-385227648
+
 ### Virtualenv-related issues
 - When creating a new virtualenv and facing `ModuleNotFoundError: No module named 'cv2'` error, it is a symlink issue (no need to install vision_opencv): https://stackoverflow.com/a/21212023
 
