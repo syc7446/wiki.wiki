@@ -14,6 +14,25 @@
 Ubuntu 18.04, ROS Melodic, Python 3.6
 - Install python3 libraries from `requirements.txt` but do it manually one by one using `python3 -m pip install [library-name]`
 
+## Mask R-CNN ROS
+- Github website: https://github.com/akio/mask_rcnn_ros
+
+## How to Use
+On the master machine:
+1. `export ROS_MASTER_URI=http://[master_ip_address]:11311`
+2. `export ROS_PI=[master_ip_address]`
+3. Run `roscore`
+4. Run the `iai_kinect2` package: `rosrun kinect2_bridge kinect2_bridge _depth_method:=opengl _reg_method:=cpu` This is the case for my personal laptop. You won't probably need the arguments.
+5. Run `topic_tools` so that Jetson can access to the topic data: `rosrun topic_tools relay /kinect2/qhd/image_color_rect /kinect2/qhd/image_color_rect/relay`
+
+On Jetson AGX Xavier:
+1. `source python_virtualenv/venv/bin/activate`
+2. `source deval/setup.bash` in `mask_rcnn_ros`
+3. `source install/setup.bash --extend` in `catkin_build_ws`
+4. `export ROS_MASTER_URI=http://[master_ip_address]:11311`
+5. `export ROS_PI=[jetson_ip_address]`
+6. Run `mask_rcnn_ros` by: `roslaunch mask_rcnn_ros mask_rcnn.launch`
+
 ## Troubleshooting
 ### Virtualenv-related issues
 - When creating a new virtualenv and facing `ModuleNotFoundError: No module named 'cv2'` error, it is a symlink issue (no need to install vision_opencv): https://stackoverflow.com/a/21212023
