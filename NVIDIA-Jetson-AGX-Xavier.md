@@ -24,8 +24,9 @@ On the master machine:
 1. `export ROS_MASTER_URI=http://[master_ip_address]:11311`
 2. `export ROS_PI=[master_ip_address]`
 3. Run `roscore`
-4. Run the `iai_kinect2` package: `rosrun kinect2_bridge kinect2_bridge _depth_method:=opengl _reg_method:=cpu` This is the case for my personal laptop. You won't probably need the arguments.
-5. Run `topic_tools` so that Jetson can access to the topic data: `rosrun topic_tools relay /kinect2/qhd/image_color_rect /kinect2/qhd/image_color_rect/relay`
+4. For 5 and 6, you need additional terminals. It is important to note that you must do `source devel/setup.bash` before you do `export ROS_MASTER_URI=http://[master_ip_address]:11311` and `export ROS_PI=[master_ip_address]`
+5. Run the `iai_kinect2` package: `rosrun kinect2_bridge kinect2_bridge _depth_method:=opengl _reg_method:=cpu` This is the case for my personal laptop. You won't probably need the arguments.
+6. Run `topic_tools` so that Jetson can access to the topic data: `rosrun topic_tools relay /kinect2/qhd/image_color_rect /kinect2/qhd/image_color_rect/relay`
 
 On Jetson AGX Xavier:
 1. `source python_virtualenv/venv/bin/activate`
