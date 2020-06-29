@@ -1,7 +1,18 @@
 # Troubleshootings
 1. ROS setup with python3.
+
 (1) Refer to this [blog](https://medium.com/@beta_b0t/how-to-setup-ros-with-python-3-44a69ca36674).
-(2) If you face the following error:
+
+(2) If you see the following error:
+```
+Traceback (most recent call last):
+  File "/home/yoon/Workspace/detectron2_ros/src/detectron2_ros/src/detectron2_ros", line 6, in <module>
+    import cv2 as cv
+ImportError: /opt/ros/kinetic/lib/python2.7/dist-packages/cv2.so: undefined symbol: PyCObject_Type
+```
+This [thread](https://stackoverflow.com/a/45600655) might help.
+
+(3) If you face the following error:
 ```
 CMake Error at /usr/share/cmake-3.5/Modules/FindBoost.cmake:1677 (message):
   Unable to find the requested Boost libraries.
