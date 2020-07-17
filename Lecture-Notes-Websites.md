@@ -9,3 +9,6 @@
 ### Machine Learning-related Topics
 * [Tutorials by Andrew W. Moore](http://www.cs.cmu.edu/~awm/tutorials.html)
 * [Blog by Marco Tulio Ribeiro](https://homes.cs.washington.edu/~marcotcr/blog/)
+
+### MLE in Python
+* [Many useful stats in python by Chad Fulton](http://www.chadfulton.com/topics.html)
