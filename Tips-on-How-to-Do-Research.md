@@ -9,3 +9,5 @@
 ### [**Why Do Experiments?** by Jonathan P. How](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8667514&tag=1)
 
 ### [**Inforgraphic about the Emotional Ups and Downs of Doing Research** by Keenan Crane](http://www.cs.cmu.edu/~kmcrane/ResearchRollercoaster.pdf)
+
+### [**The Good Research Code Handbook** by Patrick Mineault](https://goodresearch.dev)
