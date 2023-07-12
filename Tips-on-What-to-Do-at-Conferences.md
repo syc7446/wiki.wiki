@@ -1,3 +1,5 @@
+### [Journal of Machine Learning Gossip suggested by Leslie](https://journalofmlgossip.wordpress.com/)
+
 ### [**Nine things I wish I had known the first time I came to NIPS** by Jennifer Wortman Vaughan](https://medium.com/@jennwv/nine-things-i-wish-i-had-known-the-first-time-i-came-to-nips-b939330661ed)
 
 ### [**The seven deadly sins of academic conferences** by Irene Chen](http://irenechen.net/blog/2017/09/30/conference-sins.html)
