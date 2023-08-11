@@ -1,3 +1,5 @@
+### [How To Do Research by Phillip Isola and Vincent Sitzmann](http://6.8300.csail.mit.edu/sp23/lectures/L22/vincent/23_how_to_do_research.pdf)
+
 ### [**How to Write a Good Paper and How to Give a Good Talk** by Liang Huang](http://web.engr.oregonstate.edu/~huanlian/teaching/writing/cuny-gc/how-to-paper-talk-CUNY.pdf)
 
 ### [**How to Write a Paper** by University of Freiburg](http://ais.informatik.uni-freiburg.de/teaching/ws10/robotics2/pdfs/rob2-18-how-to-write-a-paper.pdf)
