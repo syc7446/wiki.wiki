@@ -1,3 +1,4 @@
+### [How To Write Papers and How To Give Talks by Bill Freeman](http://6.8300.csail.mit.edu/sp23/lectures/L22/bill/papers_and_talks_2023.pdf)
 ### [**How to Speak** by Patrick Winston](https://www.youtube.com/watch?v=Unzc731iCUY)
 ### [**10 Tips for Academic Talks** by Matt Might](http://matt.might.net/articles/academic-presentation-tips/)
 ### [**How to Deliver a Great Academic Job Talk** by Philip Guo](http://www.pgbovine.net/academic-job-talk-tips.htm)
